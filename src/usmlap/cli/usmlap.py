@@ -7,6 +7,7 @@ import typer
 lazy import matplotlib.pyplot as plt
 
 from usmlap.core.filepath import OUTPUT_ROOT
+from usmlap.solver.solution_channels import SolutionDelta
 lazy from usmlap.io.filemap import OutingFileMap, SimFileMap, StudyFileMap
 lazy from usmlap.io.parquet import read_parquet
 lazy from usmlap.io.sim_folder import make_timestamped_folder
@@ -96,6 +97,17 @@ def trackmap(simulation: Path, config_file: Path) -> None:
     filemap = OutingFileMap(simulation)
     data = read_parquet(filemap.parquet_file)
     plot_trackmap(data, TrackmapConfig.from_file(config_file))
+    plt.show()
+
+
+@app.command()
+def trackmap_delta(baseline: Path, other: Path, config_file: Path) -> None:
+    """Generate a trackmap plot showing the delta between two simulations."""
+    baseline_data = read_parquet(OutingFileMap(baseline).parquet_file)
+    other_data = read_parquet(OutingFileMap(other).parquet_file)
+    delta = SolutionDelta(baseline_data, other_data)
+    config = TrackmapConfig.from_file(config_file)
+    plot_trackmap(delta, config)
     plt.show()
 
 

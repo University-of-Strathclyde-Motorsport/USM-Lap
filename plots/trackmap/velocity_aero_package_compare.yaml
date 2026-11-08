@@ -1,0 +1,6 @@
+title: "Autocross Velocity: USM26 vs USM25 Aero"
+caxis:
+  channel_id: vCar
+  label: "∆ Velocity (ms⁻¹)"
+  cmap: coolwarm_r
+  centre: 0

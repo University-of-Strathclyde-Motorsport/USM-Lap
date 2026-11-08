@@ -10,16 +10,16 @@ from matplotlib.figure import Figure
 
 from usmlap.core.colour import HexColour
 from usmlap.plot.config.trackmap import TrackmapConfig
-from usmlap.solver.solution_channels import ChannelId, SolutionDataFrame
+from usmlap.solver.solution_channels import ChannelId, HasChannels
 from usmlap.track.coordinates import calculate_coordinates
 
 
-def plot_trackmap(data: SolutionDataFrame, config: TrackmapConfig) -> Figure:
+def plot_trackmap(data: HasChannels, config: TrackmapConfig) -> Figure:
     """Plot a trackmap."""
     fig, ax = plt.subplots(layout="constrained")
 
-    length = data.get_channel(ChannelId.LENGTH)
-    curvature = data.get_channel(ChannelId.CURVATURE)
+    length = data.get_channel_baseline(ChannelId.LENGTH)
+    curvature = data.get_channel_baseline(ChannelId.CURVATURE)
     x, y = calculate_coordinates(length, curvature)
 
     points = np.array([x, y]).T.reshape(-1, 1, 2)

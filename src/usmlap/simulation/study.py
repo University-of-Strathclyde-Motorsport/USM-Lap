@@ -8,7 +8,7 @@ import logging
 from collections.abc import Generator
 from typing import Annotated
 
-from pydantic import BeforeValidator
+from pydantic import BeforeValidator, Field
 
 from usmlap.core.nested_dict import merge_dicts
 from usmlap.core.serialisable import Serialisable
@@ -27,7 +27,7 @@ class Study(Serialisable):
     sweep: Annotated[
         SweepDefinition, BeforeValidator(generate_sweep_definition)
     ]
-    plots: StudyPlots
+    plots: StudyPlots = Field(default_factory=StudyPlots)
 
     def iter_settings(self) -> Generator[SimSettings]:
         base_settings = self.base_settings.model_dump()

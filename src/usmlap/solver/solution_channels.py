@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import logging
+from dataclasses import dataclass
 from enum import StrEnum
+from typing import Protocol
 
 import numpy as np
 import polars
@@ -165,7 +167,16 @@ def extract_mesh_channels(mesh: Mesh) -> dict[ChannelId, Array1D]:
     }
 
 
-class SolutionDataFrame:
+class HasChannels(Protocol):
+    """Protocol class for objects which channels can be retrieved from."""
+
+    def get_channel(self, channel_id: ChannelId) -> Array1D: ...
+
+    def get_channel_baseline(self, channel_id: ChannelId) -> Array1D:
+        return self.get_channel(channel_id)
+
+
+class SolutionDataFrame(HasChannels):
     """This class stores channels in a dataframe."""
 
     _df: polars.DataFrame
@@ -219,3 +230,19 @@ class SolutionDataFrame:
         if np.all(np.isnan(time)):
             return np.float64(np.nan)
         return np.nansum(time)
+
+
+@dataclass
+class SolutionDelta(HasChannels):
+    """Evaluate differences between two solutions."""
+
+    baseline: HasChannels
+    other: HasChannels
+
+    def get_channel(self, channel_id: ChannelId) -> Array1D:
+        baseline = self.baseline.get_channel(channel_id)
+        other = self.other.get_channel(channel_id)
+        return other - baseline
+
+    def get_channel_baseline(self, channel_id: ChannelId) -> Array1D:
+        return self.baseline.get_channel(channel_id)

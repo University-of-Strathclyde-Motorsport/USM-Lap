@@ -23,9 +23,13 @@ class ColourAxisConfig(AxisConfig):
     cmap: str = Field(default="viridis")
     cmin: float | None = None
     cmax: float | None = None
+    centre: float | None = None
 
     def get_new_clim(self, old: tuple[float, float]) -> tuple[float, float]:
         old_min, old_max = old
         new_min = self.cmin or old_min
         new_max = self.cmax or old_max
+        if self.centre is not None:
+            offset = max(new_max - self.centre, self.centre - new_min)
+            new_min, new_max = self.centre - offset, self.centre + offset
         return (new_min, new_max)

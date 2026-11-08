@@ -1,0 +1,20 @@
+study_name: AeroPackageComparison
+
+base_settings:
+  sim_name: AeroPackageComparison
+  solver: quasi-steady-state
+  outings:
+    - !include "sims/outings/autocross.yaml"
+  track: !include "sims/definitions/default_track_settings.yaml"
+  vehicle: !include "sims/definitions/baseline_vehicle.yaml"
+  boundary_conditions: !include "sims/definitions/default_boundary_conditions.yaml"
+
+sweep:
+  vehicle:
+    parameters:
+      aero:
+        - "data/components/aero_packages/USM26.json"
+        - "data/components/aero_packages/USM25.json"
+  sim_name:
+    - USM26
+    - USM25
