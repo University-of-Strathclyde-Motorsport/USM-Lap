@@ -5,6 +5,7 @@ from pathlib import Path
 
 import typer
 
+from usmlap.car_data.io import JsonFileFormat
 from usmlap.core.serialisable import get_file_format
 from usmlap.track.track_data import (
     load_track_from_spreadsheet,
@@ -76,3 +77,10 @@ def convert(
     data = input_format.read_file(filepath)
     output_format.write_file(output_path, data)
     logger.info("Successfully converted '%s' to '%s'", filepath, output_path)
+
+
+@app.command()
+def car_data_channels(filepath: Path) -> None:
+    """Print a list of channels in a car data file."""
+    data = JsonFileFormat.read(filepath)
+    print(data.list_channels())
