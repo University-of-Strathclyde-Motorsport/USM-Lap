@@ -1,6 +1,7 @@
 """A vector with x, y, and z components."""
 
 from collections.abc import Sequence
+from dataclasses import dataclass
 from typing import Literal
 
 import numpy as np
@@ -40,15 +41,24 @@ class Vec3:
     def as_tuple(self) -> tuple[float, float, float]:
         return (self.x, self.y, self.z)
 
+    def flip_x(self) -> Vec3:
+        return Vec3((-self.x, self.y, self.z))
+
+    def flip_y(self) -> Vec3:
+        return Vec3((self.x, -self.y, self.z))
+
+    def flip_z(self) -> Vec3:
+        return Vec3((self.x, self.y, -self.z))
+
     def __eq__(self, other: object) -> bool:
         if isinstance(other, Vec3):
-            return self._array == other._array
+            return bool(np.all(self._array == other._array))
         return NotImplemented
 
     def __add__(self, other: Vec3 | float) -> Vec3:
         if isinstance(other, Vec3):
             return Vec3(self._array + other._array)
-        elif isinstance(other, float):
+        elif isinstance(other, float | int):
             return Vec3(self._array + other)
         return NotImplemented
 
@@ -58,11 +68,29 @@ class Vec3:
     def __sub__(self, other: Vec3 | float) -> Vec3:
         if isinstance(other, Vec3):
             return Vec3(self._array - other._array)
-        elif isinstance(other, float):
+        elif isinstance(other, float | int):
             return Vec3(self._array - other)
         return NotImplemented
 
     def __mul__(self, other: float) -> Vec3:
-        if isinstance(other, float):
+        if isinstance(other, float | int):
             return Vec3(self._array * other)
         return NotImplemented
+
+    def norm(self) -> float:
+        return np.sqrt(np.sum(self._array**2))
+
+
+@dataclass
+class Line:
+    """A line between two Vec3s."""
+
+    start: Vec3
+    end: Vec3
+
+    @property
+    def delta(self) -> Vec3:
+        return self.end - self.start
+
+    def length(self) -> float:
+        return self.delta.norm()
