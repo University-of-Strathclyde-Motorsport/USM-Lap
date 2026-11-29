@@ -12,7 +12,7 @@ class Registry[KT, VT]:
     _name: str | None
     _store: dict[KT, VT]
 
-    def __init__(self, name: str | None = None) -> None:  # noqa: D107
+    def __init__(self, name: str | None = None) -> None:
         self._name = name
         self._store: dict[KT, VT] = {}
 

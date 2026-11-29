@@ -181,7 +181,7 @@ class SolutionDataFrame(HasChannels):
 
     _df: polars.DataFrame
 
-    def __init__(self, df: polars.DataFrame) -> None:  # noqa: D107
+    def __init__(self, df: polars.DataFrame) -> None:
         self._df = df
 
     @staticmethod
