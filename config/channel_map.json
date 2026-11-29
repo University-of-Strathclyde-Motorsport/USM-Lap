@@ -1,0 +1,4 @@
+{
+  "vCar": [{ "channel": "AiMAccelData_vGPSSpeed", "scaling": 0.2777777778 }],
+  "accelLat": [{ "channel": "AiM", "scaling": 0.0981 }]
+}

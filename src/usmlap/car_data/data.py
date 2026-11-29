@@ -5,13 +5,15 @@ from dataclasses import dataclass
 
 import numpy as np
 
+from usmlap.core.datatypes import Array1D
+
 
 @dataclass(frozen=True)
 class DataChannel:
     """A data channel with a name and associated data."""
 
-    _timestamps: np.ndarray[tuple[int], np.dtype[np.float64]]
-    _values: np.ndarray[tuple[int], np.dtype[np.float64]]
+    _timestamps: Array1D
+    _values: Array1D
 
     def __post_init__(self) -> None:
         if len(self._timestamps) != len(self._values):
@@ -91,3 +93,6 @@ class CarData:
 
     def list_channels(self) -> list[str]:
         return list(self.channels.keys())
+
+    def get_channel(self, channel_name: str) -> DataChannel | None:
+        return self.channels.get(channel_name)
