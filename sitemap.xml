@@ -17,10 +17,6 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/tutorials/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/summary/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
@@ -614,6 +610,10 @@
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/powertrain/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/tutorials/studies/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
