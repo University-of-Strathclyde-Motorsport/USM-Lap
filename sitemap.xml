@@ -2,270 +2,618 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/explanation/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/how-to-guides/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/quickstart/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/tutorials/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/summary/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/__main__/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/profile_performance/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/filepath/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/car_data/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/analysis/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/car_data/channel_map/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/analysis/coupling/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/car_data/convert/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/analysis/sweep_1d/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/car_data/data/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/car_data/io/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/cli/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/cli/dev_utils/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/cli/usmlap/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/competition/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/points/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/acceleration/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/autocross/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/endurance/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/event/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/competition/events/skidpad/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/colour/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/datatypes/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/filepath/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/git_tools/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/log/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/maths/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/nested_dict/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/registry/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/core/serialisable/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/datatypes/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/datatypes/vec3/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/filemap/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/parquet/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/plots/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/sim_folder/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/io/test_load/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/components/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/components/spring/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/geometry/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/geometry/decoupled_pushrod_on_wishbone/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/geometry/geometry_interface/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/metrics/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/metrics/metrics/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/points/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/points/link/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/kinematics/points/point/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/context/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/environment/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/errors/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/lambda_coefficients/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/vehicle_model/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/vehicle_state/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/powertrain/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/powertrain/interface/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/powertrain/single_motor_rwd/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/traction/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/traction/bicycle/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/traction/four_corner/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/traction/point_mass/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/traction/traction_model/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/tyre_model/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/combined/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/combined/friction_ellipse/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/pure/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/pure/constant/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/model/tyre/pure/linear/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/apex/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/comparison/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/channels/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/errors/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/common/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/generate_plots/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/ggv/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/points_sensitivities/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/sensitivity/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/studies/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/study_plots/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/style/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/utils/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/component/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/component/cell/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/component/motor/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/axes/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/line/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/scatter/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/trackmap/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/config/waveform/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/plots/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/plots/line/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/plots/scatter/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/plots/trackmap/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/plot/plots/waveform/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/cell_curves/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/lambda_coefficients/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/mesh_refinement/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/motor_curve/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/points_sensitivities/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/scripts/simulate_competition/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/competition/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/environment/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/sensitivity/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/settings/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/simulation/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/solution/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/study/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/vehicle_state/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/sweep/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/channels/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/channels/channel/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/errors/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/channels/functions/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/solution/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/channels/library/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/solution_channels/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/model/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/solver_interface/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/model/point_mass/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/telemetry_solution/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/model/vehicle_model/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qss/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/points/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qss/acceleration/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/points/competition_data/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qss/apex_velocity/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/points/points/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qss/braking/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/points/points_functions/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qss/quasi_steady_state/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/solver/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qt/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/solver/quasi_steady_state/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qt/quasi_transient/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/solver/quasi_transient/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/simulation/solver/solver_interface/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/solver/qt/transient_variable/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/coordinates/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/from_data/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/mesh/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/mesh_generation/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/settings/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/track/track_data/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/tyre/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/array/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/tyre/magic_formula/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/datatypes/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/geometry/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/proportion/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/utils/units/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/tyre/tir/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/aero/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/brakes/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/common/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/driver/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/inertia/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/parameters/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/steering/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/suspension/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/transmission/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/tyres/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/vehicle/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/accumulator/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/cell/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/motor/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/motor_controller/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/powertrain/powertrain/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/tyre/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/tyre/magic_formula/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/tyre/tir/</loc>
-         <lastmod>2026-02-16</lastmod>
-    </url>
-    <url>
-         <loc>https://university-of-strathclyde-motorsport.github.io/USM-Lap/autoapi/usmlap/vehicle/tyre/tyre_model/</loc>
-         <lastmod>2026-02-16</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
