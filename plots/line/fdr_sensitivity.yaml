@@ -1,0 +1,6 @@
+title: "FDR Sensitivity"
+colour: "#003366"
+x_value: vehicle.parameters.transmission.final_drive_ratio
+y_value: laptime
+x_label: FDR
+y_label: Laptime (s)

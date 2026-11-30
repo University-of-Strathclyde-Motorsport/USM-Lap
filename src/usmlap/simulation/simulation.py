@@ -12,6 +12,7 @@ from usmlap.io.parquet import write_parquet
 from usmlap.io.sim_folder import get_unique_filepath
 from usmlap.model.vehicle_state import TransientVariables
 from usmlap.plot.generate_plots import generate_plots
+from usmlap.plot.study_plots import generate_study_plots
 from usmlap.simulation.settings import OutingSettings, SimSettings
 from usmlap.simulation.study import Study
 from usmlap.solver.solution import create_new_solution
@@ -75,6 +76,8 @@ def run_study(study: Study, filemap: StudyFileMap) -> None:
         )
         sim_filemap = SimFileMap(sim_filepath)
         run_simulation(settings, sim_filemap)
+
+    generate_study_plots(filemap)
 
 
 def run_simulation(settings: SimSettings, filemap: SimFileMap) -> None:

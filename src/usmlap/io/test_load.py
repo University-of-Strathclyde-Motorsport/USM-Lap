@@ -7,6 +7,7 @@ from rich.progress import Progress
 
 from usmlap.core.registry import Registry
 from usmlap.core.serialisable import Serialisable
+from usmlap.plot.config.line import LineConfig
 from usmlap.plot.config.scatter import ScatterConfig
 from usmlap.plot.config.trackmap import TrackmapConfig
 from usmlap.plot.config.waveform import WaveformConfig
@@ -38,6 +39,7 @@ LoadableModelRegistry.register("vehicle", Vehicle)
 LoadableModelRegistry.register("study", Study)
 LoadableModelRegistry.register("outing", OutingSettings)
 LoadableModelRegistry.register("waveform", WaveformConfig)
+LoadableModelRegistry.register("line", LineConfig)
 LoadableModelRegistry.register("scatter", ScatterConfig)
 LoadableModelRegistry.register("trackmap", TrackmapConfig)
 
@@ -75,6 +77,7 @@ MODELS_BY_DIR: dict[Path, type[Serialisable]] = {
     Path(r"plots/waveform"): WaveformConfig,
     Path(r"plots/scatter"): ScatterConfig,
     Path(r"plots/trackmap"): TrackmapConfig,
+    Path(r"plots/line"): LineConfig,
 }
 
 _TEST_LOAD_SUFFIXES: set[str] = {".json", ".yaml"}
