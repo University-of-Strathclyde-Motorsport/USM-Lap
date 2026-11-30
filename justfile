@@ -11,3 +11,6 @@ precommit:
 
 test:
     uv run pytest
+
+update-docs:
+    mkdocs gh-deploy

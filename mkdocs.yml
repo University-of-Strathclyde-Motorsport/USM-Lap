@@ -8,7 +8,8 @@ repo_name: USM-Lap
 nav:
   - About: index.md
   - Quickstart: quickstart.md
-  - Tutorials: tutorials.md
+  - Tutorials:
+      - tutorials/studies.md
   - How-To Guides: how-to-guides.md
   - Explanation: explanation.md
 
@@ -27,6 +28,9 @@ plugins:
           options:
             show_source: true
             docstring_style: google
+
+markdown_extensions:
+  - admonition
 
 theme:
   name: material

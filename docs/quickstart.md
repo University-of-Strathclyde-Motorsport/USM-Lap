@@ -29,7 +29,7 @@ This command should print `"Hello from USM Lap!"`
 
 ## Usage
 
-Check out [Tutorials](tutorials.md) to find out how to run your first sim.
+Check out [Running a Study](tutorials/studies.md#running-a-study) to find out how to run your first sim.
 
 To view the full list of available commands:
 
