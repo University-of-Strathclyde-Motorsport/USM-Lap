@@ -61,8 +61,8 @@ def load(model: str, filepath: Path) -> None:
     """Attempt to load an object from a file."""
     try:
         model_type = LoadableModelRegistry.get_or_raise(model)
-    except KeyError as e:
-        logger.error(e)
+    except KeyError:
+        logger.exception(f"Unable to load model '{model}' from '{filepath}'")
         raise typer.Exit(-1) from None
     test_load(model_type, filepath)
 

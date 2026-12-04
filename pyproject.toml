@@ -41,6 +41,7 @@ dev = [
 
 [project.scripts]
 usmlap = "usmlap.cli.usmlap:app"
+kinematics = "usmlap.cli.kinematics:app"
 dev-utils  = "usmlap.cli.dev_utils:app"
 
 [tool.uv]

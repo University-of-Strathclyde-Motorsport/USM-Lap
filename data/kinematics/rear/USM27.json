@@ -1,0 +1,24 @@
+{
+  "suspension_type": "decoupled_pushrod_on_upright",
+  "lower_inboard_fore": { "left": [67, 238, 114.5] },
+  "lower_inboard_aft": { "left": [-135, 180, 110.5] },
+  "lower_outboard": { "left": [9.7, 548.2, 117.1] },
+  "upper_inboard_fore": { "left": [60, 266, 245] },
+  "upper_inboard_aft": { "left": [-134, 253, 247.5] },
+  "upper_outboard": { "left": [-5.3, 500.2, 287.4] },
+  "trackrod_inboard": { "left": [-143, 213, 165.6] },
+  "trackrod_outboard": { "left": [-100, 527.3, 190] },
+  "pushrod_outboard": { "left": [-7, 485.2, 253] },
+  "pushrod_rocker": { "left": [-57, 175.6, 409.7] },
+  "wheel_centre": { "left": [0, 600, 195] },
+  "contact_patch_centre": { "left": [0, 600, 0] },
+  "rocker_pivot": { "left": [19.45, 165, 379.44] },
+  "rocker_axis": { "left": [-127.36, 165, 360.7] },
+  "heave_unit": { "left": [-17.17, 164.6, 413.57] },
+  "roll_unit": {
+    "left": [-75.54, 149, 318.01],
+    "right": [-87.92, -149, 415.03]
+  },
+  "rocker_pot_rocker": { "left": [23.04, 165, 435.34] },
+  "rocker_pot_chassis": { "left": [26.84, 20, 405.58] }
+}

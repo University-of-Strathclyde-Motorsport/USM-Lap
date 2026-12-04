@@ -2,10 +2,21 @@
 
 from collections.abc import Sequence
 from dataclasses import dataclass
+from enum import Enum, auto
 from typing import Literal
 
 import numpy as np
 import numpy.typing as npt
+from pydantic import GetCoreSchemaHandler
+from pydantic_core import CoreSchema, core_schema
+
+
+class Axis(Enum):
+    """An axis in 3D space."""
+
+    X = auto()
+    Y = auto()
+    Z = auto()
 
 
 class Vec3:
@@ -37,6 +48,16 @@ class Vec3:
     @property
     def z(self) -> float:
         return self._array[2]
+
+    def get_axis(self, axis: Axis) -> float:
+        match axis:
+            case Axis.X:
+                value = self.x
+            case Axis.Y:
+                value = self.y
+            case Axis.Z:
+                value = self.z
+        return value
 
     def as_tuple(self) -> tuple[float, float, float]:
         return (self.x, self.y, self.z)
@@ -80,6 +101,35 @@ class Vec3:
     def norm(self) -> float:
         return np.sqrt(np.sum(self._array**2))
 
+    @classmethod
+    def __get_pydantic_core_schema__(
+        cls, _source_type: type, _handler: GetCoreSchemaHandler
+    ) -> CoreSchema:
+        coordinates = core_schema.tuple_schema(
+            [
+                core_schema.float_schema(),
+                core_schema.float_schema(),
+                core_schema.float_schema(),
+            ],
+        )
+        from_coordinates = core_schema.no_info_after_validator_function(
+            cls, coordinates
+        )
+
+        return core_schema.json_or_python_schema(
+            json_schema=from_coordinates,
+            python_schema=core_schema.union_schema(
+                [
+                    core_schema.is_instance_schema(cls),
+                    from_coordinates,
+                ]
+            ),
+            serialization=core_schema.plain_serializer_function_ser_schema(
+                lambda v: v.as_tuple(),
+                return_schema=coordinates,
+            ),
+        )
+
 
 @dataclass
 class Line:
@@ -94,3 +144,6 @@ class Line:
 
     def length(self) -> float:
         return self.delta.norm()
+
+    def centre(self) -> Vec3:
+        return (self.start + self.end) * 0.5
