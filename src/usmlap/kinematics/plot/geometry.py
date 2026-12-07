@@ -68,22 +68,24 @@ def plot_suspension_lines(lines: SuspensionLines) -> Figure:
         ax.grid(True)
         ax.set_aspect("equal")
 
-    plot_suspension_projected(axs[0, 0], lines, (Axis.Y, Axis.X))
-    plot_suspension_projected(axs[1, 0], lines, (Axis.Y, Axis.Z))
-    plot_suspension_projected(axs[1, 1], lines, (Axis.X, Axis.Z))
-    plot_suspension_isometric(axs[0, 1], lines)
+    plot_suspension_projected(axs[0, 0], lines, (Axis.Y, Axis.X), Side.LEFT)
+    plot_suspension_projected(axs[1, 0], lines, (Axis.Y, Axis.Z), Side.LEFT)
+    plot_suspension_projected(axs[1, 1], lines, (Axis.X, Axis.Z), Side.LEFT)
+    plot_suspension_isometric(axs[0, 1], lines, Side.LEFT)
+    plot_suspension_isometric(axs[0, 1], lines, Side.RIGHT)
+    _configure_isometric_axes(axs[0, 1])
 
     return fig
 
 
 def plot_suspension_projected(
-    ax: plt.Axes, lines: SuspensionLines, axes: tuple[Axis, Axis]
+    ax: plt.Axes, lines: SuspensionLines, axes: tuple[Axis, Axis], side: Side
 ) -> None:
     """Plot a list of suspension lines projected onto a plane."""
     x_axis, y_axis = axes
     for line_type, links in lines.items():
         for link in links:
-            line = link.line(Side.LEFT)
+            line = link.line(side)
             x = [line.start.get_axis(x_axis), line.end.get_axis(x_axis)]
             y = [line.start.get_axis(y_axis), line.end.get_axis(y_axis)]
             ax.plot(x, y, color=line_type.line_colour(), marker="o")
@@ -91,23 +93,25 @@ def plot_suspension_projected(
             ax.spines["right"].set_visible(False)
 
 
-def plot_suspension_isometric(ax: plt.Axes, lines: SuspensionLines) -> None:
+def plot_suspension_isometric(
+    ax: plt.Axes, lines: SuspensionLines, side: Side
+) -> None:
     """Plot a list of suspension lines in isometric view."""
     for line_type, links in lines.items():
         for link in links:
-            line = link.line(Side.LEFT)
+            line = link.line(side)
             x = [line.start.get_axis(Axis.X), line.end.get_axis(Axis.X)]
             y = [line.start.get_axis(Axis.Y), line.end.get_axis(Axis.Y)]
             z = [line.start.get_axis(Axis.Z), line.end.get_axis(Axis.Z)]
-            ax.plot(x, y, z, color=line_type.line_colour())
-
-    _configure_isometric_axes(ax)
+            ax.plot(x, y, z, color=line_type.line_colour(), marker=".")
 
 
 def _configure_isometric_axes(ax: plt.Axes) -> None:
     """Configure the axes for isometric view."""
     ax.set_axis_off()
+    ax.view_init(elev=-30, azim=45)  # ty: ignore
     ax.set_proj_type("ortho")  # ty: ignore
+    ax.set_aspect("equal")
     zoom = 0.7  # Smaller means more zoom
     for get_limits, set_limits in (
         (ax.get_xlim3d, ax.set_xlim3d),  # ty: ignore
