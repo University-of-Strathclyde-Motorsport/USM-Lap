@@ -1,7 +1,8 @@
 """Decoupled suspension with a pushrod attached to the pushrod."""
 
-from typing import Literal
+from typing import Literal, Self
 
+from usmlap.core.datatypes import LeftRight
 from usmlap.kinematics.geometry.geometry_interface import SuspensionGeometry
 from usmlap.kinematics.plot.geometry import SuspensionLines, SuspensionLineType
 from usmlap.kinematics.points.link import (
@@ -128,3 +129,6 @@ class DecoupledPushrodOnUpright(SuspensionGeometry):
             SuspensionLineType.HEAVE_UNIT: [AcrossLink(self.heave_unit)],
             SuspensionLineType.ROLL_UNIT: [AcrossLink(self.roll_unit)],
         }
+
+    def move_suspension(self, distance: LeftRight[float]) -> Self:
+        

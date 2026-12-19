@@ -101,6 +101,17 @@ class Vec3:
     def norm(self) -> float:
         return np.sqrt(np.sum(self._array**2))
 
+    def unit(self) -> Vec3:
+        if norm := self.norm():
+            return self * (1 / norm)
+        raise ValueError("No unit vector for vector with no length")
+
+    def dot(self, other: Vec3) -> float:
+        return np.dot(self._array, other._array)
+
+    def cross(self, other: Vec3) -> Vec3:
+        return Vec3(np.cross(self._array, other._array))
+
     @classmethod
     def __get_pydantic_core_schema__(
         cls, _source_type: type, _handler: GetCoreSchemaHandler
