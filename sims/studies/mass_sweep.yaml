@@ -3,7 +3,8 @@ study_name: MassSweep
 base_settings:
   sim_name: TestSimulation
   solver: quasi-steady-state
-  outings: !include "sims/definitions/competition.yaml"
+  outings:
+    - !include "sims/outings/autocross.yaml"
   vehicle: !include "sims/definitions/baseline_vehicle.yaml"
   boundary_conditions:
     initial_soc: 1

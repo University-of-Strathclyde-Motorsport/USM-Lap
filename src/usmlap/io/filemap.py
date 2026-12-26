@@ -9,6 +9,16 @@ from pathlib import Path
 PLOT_EXTENSIONS = {".png", ".svg", ".jpg"}
 
 
+@dataclass
+class NoCommonOutingError(Exception):
+    """Raised if no common outing exists for a study."""
+
+    study: StudyFileMap
+
+    def __str__(self) -> str:
+        return f"No common outing for {self.study.root}"
+
+
 @dataclass(frozen=True, slots=True)
 class StudyFileMap:
     """A mapping of the files associates with a study.
@@ -48,6 +58,20 @@ class StudyFileMap:
             if file.suffix in PLOT_EXTENSIONS
         )
 
+    def get_common_outings(self) -> set[str]:
+        sims = self.sims
+        first = next(sims, None)
+        if first is None:
+            return set()
+        return first.outing_ids.intersection(*(sim.outing_ids for sim in sims))
+
+    def get_default_outing(self) -> str:
+        default = next(iter(self.get_common_outings()), None)
+        if default is None:
+            raise NoCommonOutingError(self)
+        else:
+            return default
+
 
 @dataclass(frozen=True, slots=True)
 class SimFileMap:
@@ -70,6 +94,10 @@ class SimFileMap:
     @property
     def outings_by_id(self) -> dict[str, OutingFileMap]:
         return {outing.outing_id: outing for outing in self.outings}
+
+    @property
+    def outing_ids(self) -> set[str]:
+        return set(self.outings_by_id.keys())
 
     @property
     def settings_file(self) -> Path:

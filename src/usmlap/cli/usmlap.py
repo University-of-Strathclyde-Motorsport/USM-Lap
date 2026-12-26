@@ -15,9 +15,11 @@ lazy from usmlap.io.test_load import (
     test_load,
     test_load_all,
 )
+lazy from usmlap.plot.config.line import LineConfig
 lazy from usmlap.plot.config.scatter import ScatterConfig
 lazy from usmlap.plot.config.trackmap import TrackmapConfig
 lazy from usmlap.plot.config.waveform import WaveformConfig
+lazy from usmlap.plot.plots.line import plot_line
 lazy from usmlap.plot.plots.scatter import plot_scatter
 lazy from usmlap.plot.plots.trackmap import plot_trackmap
 lazy from usmlap.plot.plots.waveform import plot_waveform
@@ -79,6 +81,18 @@ def waveform(simulation: Path, config_file: Path) -> None:
     filemap = OutingFileMap(simulation)
     data = read_parquet(filemap.parquet_file)
     plot_waveform(data, WaveformConfig.from_file(config_file))
+    plt.show()
+
+
+@app.command()
+def line(
+    simulation: Path, config_file: Path, outing: str | None = None
+) -> None:
+    """Generate a line plot of a simulation."""
+    filemap = StudyFileMap(simulation)
+    config = LineConfig.from_file(config_file)
+    outing = outing or filemap.get_default_outing()
+    plot_line(filemap, outing, config)
     plt.show()
 
 

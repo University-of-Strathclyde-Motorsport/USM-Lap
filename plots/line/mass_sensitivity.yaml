@@ -1,6 +1,6 @@
 title: Mass Sensitivity
 colour: "#003366"
 x_value: vehicle.parameters.inertia.curb_mass
-y_value: laptime
+metric: elapsed-time
 x_label: Curb Mass (kg)
 y_label: Laptime (s)
