@@ -29,6 +29,7 @@ class TrackNode(BaseModel):
 
     """
 
+    s_lap: float = Field(ge=0)
     position: float = Field(ge=0)
     length: float = Field(gt=0)
     curvature: float
@@ -37,7 +38,7 @@ class TrackNode(BaseModel):
     banking: float = Field(ge=-math.pi / 2, le=math.pi / 2, default=0)
     grip_factor: float = Field(gt=0, default=1)
     sector: str = Field(default="Sector 1")
-    lap_number: int = Field(default=1)
+    lap_number: int = Field(ge=1, default=1)
     start_coordinate: tuple[float, float] = Field(default=(0, 0))
     end_coordinate: tuple[float, float] = Field(default=(0, 0))
     heading_angle: float = Field(default=0)
@@ -72,6 +73,11 @@ class TrackNode(BaseModel):
 
     def z_to_z(self, value: float) -> float:
         return value * math.cos(self.banking) * math.cos(self.inclination)
+
+    def set_lap(self, lap_number: int, track_length: float) -> TrackNode:
+        self.lap_number = lap_number
+        self.position = self.s_lap + (track_length * (lap_number - 1))
+        return self.model_copy()
 
 
 @dataclass

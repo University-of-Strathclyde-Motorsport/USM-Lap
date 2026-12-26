@@ -1,6 +1,7 @@
 """This module contains code for generating a track mesh."""
 
 import math
+from collections.abc import Generator
 
 import numpy as np
 import numpy.typing as npt
@@ -49,6 +50,7 @@ def generate_mesh(settings: TrackSettings) -> Mesh:
 
     nodes = [
         TrackNode(
+            s_lap=position[i],
             position=position[i],
             length=length[i],
             curvature=curvature[i],
@@ -70,9 +72,12 @@ def generate_mesh(settings: TrackSettings) -> Mesh:
 
     nodes = _set_heading_angle(nodes, settings.initial_heading)
     nodes = _set_coordinates(nodes, settings.initial_coordinates)
+    nodes = _generate_laps(
+        nodes, n_laps=settings.n_laps, track_length=track_length
+    )
 
     return Mesh(
-        nodes=nodes,
+        nodes=list(nodes),
         configuration=track_data.configuration,
         track_name=track_data.print_name,
         location=track_data.location,
@@ -411,3 +416,11 @@ def _correct_displacement(
         nodes[i].curvature = curvature[i]
 
     return nodes
+
+
+def _generate_laps(
+    nodes: list[TrackNode], n_laps: int, track_length: float
+) -> Generator[TrackNode]:
+    for lap_number in range(1, n_laps + 1):
+        for node in nodes:
+            yield node.set_lap(lap_number, track_length)

@@ -21,6 +21,7 @@ class ChannelId(StrEnum):
     """Enumeration of telemetry channel ids."""
 
     S_LAP = "sLap"
+    POSITION = "position"
     LENGTH = "length"
     RADIUS = "radius"
     CURVATURE = "curvature"
@@ -62,7 +63,8 @@ class ChannelId(StrEnum):
 def extract_channels(s: Solution) -> dict[ChannelId, Array1D]:
     """Extract channels from a s to save to file."""
     return {
-        ChannelId.S_LAP: np.array([node.track_node.position for node in s]),
+        ChannelId.S_LAP: np.array([node.track_node.s_lap for node in s]),
+        ChannelId.POSITION: np.array([node.track_node.position for node in s]),
         ChannelId.LENGTH: np.array([node.length for node in s]),
         ChannelId.CURVATURE: np.array(
             [node.track_node.curvature for node in s]
@@ -158,7 +160,8 @@ def extract_channels(s: Solution) -> dict[ChannelId, Array1D]:
 def extract_mesh_channels(mesh: Mesh) -> dict[ChannelId, Array1D]:
     """Extract channels from a mesh to save to file."""
     return {
-        ChannelId.S_LAP: np.array([node.position for node in mesh]),
+        ChannelId.S_LAP: np.array([node.s_lap for node in mesh]),
+        ChannelId.POSITION: np.array([node.position for node in mesh]),
         ChannelId.LENGTH: np.array([node.length for node in mesh]),
         ChannelId.CURVATURE: np.array([node.curvature for node in mesh]),
         ChannelId.ELEVATION: np.array([node.elevation for node in mesh]),

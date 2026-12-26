@@ -1,4 +1,5 @@
 id: endurance
 track:
   track_file: "data/tracks/FS AutoX Germany 2012.json"
+  n_laps: 22
   resolution: 0.5

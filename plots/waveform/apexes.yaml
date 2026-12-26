@@ -1,6 +1,6 @@
 title: "Velocity Profile"
 xaxis:
-  channel_id: sLap
+  channel_id: position
 axes:
   - ylabel: Velocity (ms⁻¹)
     height: 2

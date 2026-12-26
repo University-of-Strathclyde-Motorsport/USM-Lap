@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from pydantic import Field
+
 from usmlap.core.serialisable import Serialisable
 
 
@@ -13,6 +15,7 @@ class TrackSettings(Serialisable):
     Properties:
         track_file (Path): A track data file.
         resolution (float): The resolution of the mesh, in metres.
+        n_laps (int): The number of laps (default = ``1``)
         smooth (bool): Whether to smooth the curvature data (default =
             ``True``).
         correct_tangency (bool): Whether to apply tangency correction to the
@@ -23,6 +26,7 @@ class TrackSettings(Serialisable):
 
     track_file: Path
     resolution: float
+    n_laps: int = Field(default=1, ge=1)
     smooth: bool = True
     initial_heading: float = 0
     initial_coordinates: tuple[float, float] = (0, 0)
