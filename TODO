@@ -1,0 +1,43 @@
+# TODO List
+
+## Refactor
+
+- Finish deprecating scripts module
+- Deprecate competition module
+- Improve `Vehicle State` calculations - "make invalid states unrepresentable"!
+- Revisit polymorphic model loading - discriminated unions?
+
+## Fidelity/Correlation
+
+- Improve efficiency modelling
+
+## Capability
+
+- Dedicated points sensitivity calculations? Perhaps as a yaml?
+- Car data
+  - Convert car data to lapsim dataframe
+  - Generate track mesh from run
+  - Run mirror simulation
+  - Automatically re-fit parameters
+  - Automate correlation loop
+
+## Car Data
+
+- Convert car data to lapsim dataframe
+
+## Performance
+
+- Decrease storage use - remove duplicated data (e.g. track mesh)
+- Add performance benchmarks
+- Decrease solve time
+
+## User Experience
+
+- Improve console logging - seperate `DEBUG` and `TRACE`, don't log all `INFO`
+- Add JSON schema for yaml intellisense
+
+## Documentation
+
+- Migrate to Zensical
+- Add more user examples
+- Improve dev documentation
