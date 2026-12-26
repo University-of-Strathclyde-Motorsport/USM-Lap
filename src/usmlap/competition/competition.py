@@ -12,7 +12,7 @@ from usmlap.competition.events.endurance import Endurance
 from usmlap.competition.events.event import EventInterface
 from usmlap.competition.events.skidpad import Skidpad
 from usmlap.competition.points import CompetitionData, CompetitionPoints
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.solver.telemetry_solution import TelemetrySolution
 from usmlap.vehicle.vehicle import Vehicle
 

@@ -11,7 +11,8 @@ from usmlap.plot.config.line import LineConfig
 from usmlap.plot.config.scatter import ScatterConfig
 from usmlap.plot.config.trackmap import TrackmapConfig
 from usmlap.plot.config.waveform import WaveformConfig
-from usmlap.simulation.settings import OutingSettings
+from usmlap.simulation.settings.competition import CompetitionData
+from usmlap.simulation.settings.outing import OutingSettings
 from usmlap.simulation.study import Study
 from usmlap.track.track_data import TrackData
 from usmlap.vehicle.aero import AeroPackage
@@ -42,6 +43,7 @@ LoadableModelRegistry.register("waveform", WaveformConfig)
 LoadableModelRegistry.register("line", LineConfig)
 LoadableModelRegistry.register("scatter", ScatterConfig)
 LoadableModelRegistry.register("trackmap", TrackmapConfig)
+LoadableModelRegistry.register("competition_data", CompetitionData)
 
 
 def test_load(
@@ -63,6 +65,7 @@ MODELS_BY_DIR: dict[Path, type[Serialisable]] = {
     Path(r"data/tracks"): TrackData,
     Path(r"data/drivers"): Driver,
     Path(r"data/bms/thermal_derate"): ThermalDerateCurve,
+    Path(r"data/competition_new"): CompetitionData,
     Path(r"data/components/accumulators"): Accumulator,
     Path(r"data/components/aero_packages"): AeroPackage,
     Path(r"data/components/brake_calipers"): BrakeCaliper,

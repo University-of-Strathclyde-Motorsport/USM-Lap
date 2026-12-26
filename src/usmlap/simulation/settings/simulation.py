@@ -1,4 +1,4 @@
-"""This module defines settings for a simulation."""
+"""Settings for a single simulation."""
 
 from __future__ import annotations
 
@@ -7,7 +7,6 @@ from typing import Annotated
 
 from pydantic import (
     AfterValidator,
-    BaseModel,
     BeforeValidator,
     Field,
     PlainSerializer,
@@ -18,21 +17,16 @@ from usmlap.core.filepath import OUTPUT_ROOT
 from usmlap.core.git_tools import get_git_hash
 from usmlap.core.serialisable import Serialisable
 from usmlap.model.context import GlobalContext
-from usmlap.model.environment import EnvironmentSettings
-from usmlap.model.lambda_coefficients import LambdaCoefficients
-from usmlap.model.vehicle_model import VehicleModelSettings
 from usmlap.plot.generate_plots import PlotSettings
+from usmlap.simulation.settings.boundary_conditions import (
+    BoundaryConditionSettings,
+)
+from usmlap.simulation.settings.competition import CompetitionData
+from usmlap.simulation.settings.outing import OutingSettings
+from usmlap.simulation.settings.vehicle import VehicleSettings
 from usmlap.solver import QuasiTransientSolver as QT
 from usmlap.solver import SolverInterface, SolverRegistry
-from usmlap.track.settings import TrackSettings
 from usmlap.vehicle.vehicle import Vehicle
-
-
-class OutingSettings(Serialisable):
-    """Settings for an outing."""
-
-    id: str
-    track: TrackSettings
 
 
 class SimSettings(Serialisable):
@@ -48,10 +42,12 @@ class SimSettings(Serialisable):
     outings: Annotated[
         list[OutingSettings], AfterValidator(_ensure_at_least_one_outing)
     ]
-    # track: TrackSettings
     output_path: Path = OUTPUT_ROOT
     vehicle: VehicleSettings
     boundary_conditions: BoundaryConditionSettings
+    competition_data: CompetitionData = Field(
+        default_factory=CompetitionData.default
+    )
     plots: PlotSettings = Field(default_factory=PlotSettings)
 
     @computed_field
@@ -74,22 +70,3 @@ def _ensure_at_least_one_outing(
     if len(outings) == 0:
         raise ValueError("At least one outing must be defined")
     return outings
-
-
-class VehicleSettings(BaseModel):
-    """Settings for the vehicle and vehicle model."""
-
-    parameters: Annotated[Vehicle, BeforeValidator(Vehicle.initialise)]
-    vehicle_model: VehicleModelSettings = Field(
-        default_factory=VehicleModelSettings
-    )
-    environment: EnvironmentSettings
-    lambdas: LambdaCoefficients
-
-
-class BoundaryConditionSettings(BaseModel):
-    """Boundary conditions for the simulation."""
-
-    initial_soc: float = Field(gt=0, le=1, default=1)
-    initial_cell_temperature: float | None = None  # default to TAmbient
-    initial_velocity: float = 0

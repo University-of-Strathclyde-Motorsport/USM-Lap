@@ -3,7 +3,7 @@
 from rich.progress import Progress
 
 from usmlap.competition.competition import Competition
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.vehicle.parameters import Parameter, get_new_vehicle
 from usmlap.vehicle.vehicle import Vehicle
 

@@ -11,7 +11,7 @@ from usmlap.plot.points_sensitivities import (
     plot_points_sensitivities,
 )
 from usmlap.simulation.sensitivity import points_sensitivity
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.vehicle.parameters import list_all_parameters
 from usmlap.vehicle.vehicle import Vehicle
 

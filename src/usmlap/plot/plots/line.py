@@ -6,8 +6,8 @@ from matplotlib.figure import Figure
 from usmlap.core.nested_dict import get_nested_value
 from usmlap.io.filemap import StudyFileMap
 from usmlap.plot.config.line import LineConfig
-from usmlap.post.metrics.interface import compute_metric
-from usmlap.simulation.settings import SimSettings
+from usmlap.post.metrics.interface import compute_outing_metric
+from usmlap.simulation.settings.simulation import SimSettings
 
 
 def plot_line(study: StudyFileMap, outing: str, config: LineConfig) -> Figure:
@@ -24,7 +24,8 @@ def plot_line(study: StudyFileMap, outing: str, config: LineConfig) -> Figure:
 
     outings = [sim.get_outing(outing) for sim in study.sims]
     y_values = [
-        compute_metric(outing, config.metric_function) for outing in outings
+        compute_outing_metric(outing, config.metric_function)
+        for outing in outings
     ]
 
     ax.plot(x_values, y_values, color=config.colour, marker="o")

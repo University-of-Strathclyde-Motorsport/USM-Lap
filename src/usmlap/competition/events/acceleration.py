@@ -9,7 +9,7 @@ from usmlap.competition.points import (
     CompetitionPoints,
     calculate_points,
 )
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.simulation.simulation import simulate
 from usmlap.solver.telemetry_solution import TelemetrySolution
 from usmlap.track.mesh import Mesh

@@ -13,7 +13,8 @@ from usmlap.io.sim_folder import get_unique_filepath
 from usmlap.model.vehicle_state import TransientVariables
 from usmlap.plot.generate_plots import generate_plots
 from usmlap.plot.study_plots import generate_study_plots
-from usmlap.simulation.settings import OutingSettings, SimSettings
+from usmlap.simulation.settings.outing import OutingSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.simulation.study import Study
 from usmlap.solver.solution import create_new_solution
 from usmlap.solver.solution_channels import SolutionDataFrame

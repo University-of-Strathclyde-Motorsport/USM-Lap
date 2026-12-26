@@ -1,0 +1,26 @@
+print_name: "FSG 2012"
+acceleration:
+  best_time: 3.454
+  minimum_points: 3.5
+  maximum_points: 75
+  maximum_time_scalar: 1.7
+skidpad:
+  best_time: 5.753
+  minimum_points: 3.5
+  maximum_points: 75
+  maximum_time_scalar: 1.35
+autocross:
+  best_time: 75.933
+  minimum_points: 5
+  maximum_points: 100
+  maximum_time_scalar: 1.4
+endurance:
+  best_time: 1420.558
+  minimum_points: 25
+  maximum_points: 325
+  maximum_time_scalar: 1.5
+efficiency:
+  best_ef: 5056345
+  minimum_points: 0
+  maximum_points: 100
+  maximum_ef_scalar: 2

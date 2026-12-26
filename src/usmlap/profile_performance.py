@@ -4,7 +4,7 @@ import cProfile
 import pstats
 from pathlib import Path
 
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.simulation.simulation import simulate  # noqa: S1128 F401
 from usmlap.track.mesh_generation import generate_mesh
 from usmlap.track.track_data import TrackData

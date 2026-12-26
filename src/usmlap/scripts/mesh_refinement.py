@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 
 from usmlap.plot.style import USM_BLUE, USM_LIGHT_BLUE, USM_ORANGE
 from usmlap.plot.utils import combined_legend
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.simulation.simulation import get_initial_state, simulate
 from usmlap.solver import QuasiTransientSolver
 from usmlap.track.mesh_generation import generate_mesh

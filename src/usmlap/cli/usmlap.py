@@ -24,7 +24,7 @@ lazy from usmlap.plot.plots.scatter import plot_scatter
 lazy from usmlap.plot.plots.trackmap import plot_trackmap
 lazy from usmlap.plot.plots.waveform import plot_waveform
 lazy from usmlap.plot.study_plots import generate_study_plots
-lazy from usmlap.simulation.settings import SimSettings
+lazy from usmlap.simulation.settings.simulation import SimSettings
 lazy from usmlap.simulation.simulation import run_simulation, run_study
 lazy from usmlap.simulation.study import Study
 lazy from usmlap.solver.solution_channels import SolutionDelta

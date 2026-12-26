@@ -13,7 +13,7 @@ from pydantic import BeforeValidator, Field
 from usmlap.core.nested_dict import merge_dicts
 from usmlap.core.serialisable import Serialisable
 from usmlap.plot.studies import StudyPlots
-from usmlap.simulation.settings import SimSettings
+from usmlap.simulation.settings.simulation import SimSettings
 from usmlap.simulation.sweep import SweepDefinition, generate_sweep_definition
 
 logger = logging.getLogger(__name__)
