@@ -1327,6 +1327,20 @@ wheels = [
 ]
 
 [[package]]
+name = "seaborn"
+version = "0.13.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "matplotlib" },
+    { name = "numpy" },
+    { name = "pandas" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/86/59/a451d7420a77ab0b98f7affa3a1d78a313d2f7281a57afb1a34bae8ab412/seaborn-0.13.2.tar.gz", hash = "sha256:93e60a40988f4d65e9f4885df477e2fdaff6b73a9ded434c1ab356dd57eefff7", size = 1457696, upload-time = "2024-01-25T13:21:52.551Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/83/11/00d3c3dfc25ad54e731d91449895a79e4bf2384dc3ac01809010ba88f6d5/seaborn-0.13.2-py3-none-any.whl", hash = "sha256:636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987", size = 294914, upload-time = "2024-01-25T13:21:49.598Z" },
+]
+
+[[package]]
 name = "shellingham"
 version = "1.5.4"
 source = { registry = "https://pypi.org/simple" }
@@ -1394,6 +1408,20 @@ wheels = [
 ]
 
 [[package]]
+name = "types-seaborn"
+version = "0.13.2.20261217"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "matplotlib" },
+    { name = "numpy" },
+    { name = "pandas-stubs" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/7a/2c/2672d90cff137f14d02f76fa8467748aae7bc5545ab0a4d8d08ac9aff845/types_seaborn-0.13.2.20261217.tar.gz", hash = "sha256:11c82cb330e92c82430d3d7404867669551a6d742a0023d300f786f0510dbdcc", size = 30519, upload-time = "2026-12-17T07:53:19.352Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c6/10/049aa5da20692f7cd722dbe1a51470f0ccfca0acb5e61a50ced0978b566b/types_seaborn-0.13.2.20261217-py3-none-any.whl", hash = "sha256:c3567517cc2b63aca530465a487b94294f64f982c4ecf4b8a46439dd39fd3ea5", size = 41213, upload-time = "2026-12-17T07:53:18.485Z" },
+]
+
+[[package]]
 name = "typing-extensions"
 version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1450,7 +1478,9 @@ dependencies = [
     { name = "rich" },
     { name = "scipy" },
     { name = "scipy-stubs" },
+    { name = "seaborn" },
     { name = "typer" },
+    { name = "types-seaborn" },
     { name = "yamlrocks" },
 ]
 
@@ -1486,7 +1516,9 @@ requires-dist = [
     { name = "rich", specifier = ">=14.3.2" },
     { name = "scipy", specifier = ">=1.16.2" },
     { name = "scipy-stubs", specifier = ">=1.16.2.4" },
+    { name = "seaborn", specifier = ">=0.13.2" },
     { name = "typer", specifier = ">=0.27.3" },
+    { name = "types-seaborn", specifier = ">=0.13.2.20261217" },
     { name = "yamlrocks", specifier = ">=0.7.1" },
 ]
 
