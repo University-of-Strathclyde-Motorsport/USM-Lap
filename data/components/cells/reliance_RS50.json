@@ -1,0 +1,177 @@
+{
+  "print_name": "Reliance RS50",
+  "capacity": 64800,
+  "charge_capacity": 18000,
+  "thermal_mass": 66,
+  "nominal_voltage": 3.6,
+  "voltage_lookup": [
+    { "state_of_charge": 1, "voltage": 4.2 },
+    { "state_of_charge": 0.35, "voltage": 3.49 },
+    { "state_of_charge": 0.11, "voltage": 3.108 },
+    { "state_of_charge": 0, "voltage": 2.5 }
+  ],
+  "resistance_lookup": [
+    {
+      "temperature": 10,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.025999 },
+        { "state_of_charge": 0.1, "resistance": 0.025999 },
+        { "state_of_charge": 0.2, "resistance": 0.021376 },
+        { "state_of_charge": 0.3, "resistance": 0.018463 },
+        { "state_of_charge": 0.4, "resistance": 0.016985 },
+        { "state_of_charge": 0.5, "resistance": 0.017218 },
+        { "state_of_charge": 0.6, "resistance": 0.016159 },
+        { "state_of_charge": 0.7, "resistance": 0.015148 },
+        { "state_of_charge": 0.8, "resistance": 0.015434 },
+        { "state_of_charge": 0.9, "resistance": 0.015985 },
+        { "state_of_charge": 1, "resistance": 0.015985 }
+      ]
+    },
+    {
+      "temperature": 15,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.023053 },
+        { "state_of_charge": 0.1, "resistance": 0.023053 },
+        { "state_of_charge": 0.2, "resistance": 0.018209 },
+        { "state_of_charge": 0.3, "resistance": 0.016153 },
+        { "state_of_charge": 0.4, "resistance": 0.014772 },
+        { "state_of_charge": 0.5, "resistance": 0.014793 },
+        { "state_of_charge": 0.6, "resistance": 0.013996 },
+        { "state_of_charge": 0.7, "resistance": 0.013363 },
+        { "state_of_charge": 0.8, "resistance": 0.013624 },
+        { "state_of_charge": 0.9, "resistance": 0.014037 },
+        { "state_of_charge": 1, "resistance": 0.014037 }
+      ]
+    },
+    {
+      "temperature": 20,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.020402 },
+        { "state_of_charge": 0.1, "resistance": 0.020402 },
+        { "state_of_charge": 0.2, "resistance": 0.015415 },
+        { "state_of_charge": 0.3, "resistance": 0.013808 },
+        { "state_of_charge": 0.4, "resistance": 0.012679 },
+        { "state_of_charge": 0.5, "resistance": 0.012542 },
+        { "state_of_charge": 0.6, "resistance": 0.011907 },
+        { "state_of_charge": 0.7, "resistance": 0.011576 },
+        { "state_of_charge": 0.8, "resistance": 0.011806 },
+        { "state_of_charge": 0.9, "resistance": 0.012085 },
+        { "state_of_charge": 1, "resistance": 0.012085 }
+      ]
+    },
+    {
+      "temperature": 25,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.017882 },
+        { "state_of_charge": 0.1, "resistance": 0.017882 },
+        { "state_of_charge": 0.2, "resistance": 0.012683 },
+        { "state_of_charge": 0.3, "resistance": 0.011399 },
+        { "state_of_charge": 0.4, "resistance": 0.010649 },
+        { "state_of_charge": 0.5, "resistance": 0.010396 },
+        { "state_of_charge": 0.6, "resistance": 0.009868 },
+        { "state_of_charge": 0.7, "resistance": 0.009783 },
+        { "state_of_charge": 0.8, "resistance": 0.009981 },
+        { "state_of_charge": 0.9, "resistance": 0.01013 },
+        { "state_of_charge": 1, "resistance": 0.01013 }
+      ]
+    },
+    {
+      "temperature": 30,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.015292 },
+        { "state_of_charge": 0.1, "resistance": 0.015292 },
+        { "state_of_charge": 0.2, "resistance": 0.011008 },
+        { "state_of_charge": 0.3, "resistance": 0.009668 },
+        { "state_of_charge": 0.4, "resistance": 0.009506 },
+        { "state_of_charge": 0.5, "resistance": 0.0091 },
+        { "state_of_charge": 0.6, "resistance": 0.009006 },
+        { "state_of_charge": 0.7, "resistance": 0.008856 },
+        { "state_of_charge": 0.8, "resistance": 0.009068 },
+        { "state_of_charge": 0.9, "resistance": 0.009033 },
+        { "state_of_charge": 1, "resistance": 0.009033 }
+      ]
+    },
+    {
+      "temperature": 35,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.012942 },
+        { "state_of_charge": 0.1, "resistance": 0.012942 },
+        { "state_of_charge": 0.2, "resistance": 0.009654 },
+        { "state_of_charge": 0.3, "resistance": 0.00854 },
+        { "state_of_charge": 0.4, "resistance": 0.008536 },
+        { "state_of_charge": 0.5, "resistance": 0.007942 },
+        { "state_of_charge": 0.6, "resistance": 0.008144 },
+        { "state_of_charge": 0.7, "resistance": 0.00795 },
+        { "state_of_charge": 0.8, "resistance": 0.008161 },
+        { "state_of_charge": 0.9, "resistance": 0.008022 },
+        { "state_of_charge": 1, "resistance": 0.008022 }
+      ]
+    },
+    {
+      "temperature": 40,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.010679 },
+        { "state_of_charge": 0.1, "resistance": 0.010679 },
+        { "state_of_charge": 0.2, "resistance": 0.008385 },
+        { "state_of_charge": 0.3, "resistance": 0.007557 },
+        { "state_of_charge": 0.4, "resistance": 0.00765 },
+        { "state_of_charge": 0.5, "resistance": 0.006851 },
+        { "state_of_charge": 0.6, "resistance": 0.00728 },
+        { "state_of_charge": 0.7, "resistance": 0.007056 },
+        { "state_of_charge": 0.8, "resistance": 0.007257 },
+        { "state_of_charge": 0.9, "resistance": 0.007058 },
+        { "state_of_charge": 1, "resistance": 0.007058 }
+      ]
+    },
+    {
+      "temperature": 45,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.009897 },
+        { "state_of_charge": 0.1, "resistance": 0.009897 },
+        { "state_of_charge": 0.2, "resistance": 0.007842 },
+        { "state_of_charge": 0.3, "resistance": 0.007159 },
+        { "state_of_charge": 0.4, "resistance": 0.007219 },
+        { "state_of_charge": 0.5, "resistance": 0.006564 },
+        { "state_of_charge": 0.6, "resistance": 0.006983 },
+        { "state_of_charge": 0.7, "resistance": 0.00672 },
+        { "state_of_charge": 0.8, "resistance": 0.006912 },
+        { "state_of_charge": 0.9, "resistance": 0.006638 },
+        { "state_of_charge": 1, "resistance": 0.006638 }
+      ]
+    },
+    {
+      "temperature": 50,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.009123 },
+        { "state_of_charge": 0.1, "resistance": 0.009123 },
+        { "state_of_charge": 0.2, "resistance": 0.007298 },
+        { "state_of_charge": 0.3, "resistance": 0.006757 },
+        { "state_of_charge": 0.4, "resistance": 0.006786 },
+        { "state_of_charge": 0.5, "resistance": 0.006276 },
+        { "state_of_charge": 0.6, "resistance": 0.006697 },
+        { "state_of_charge": 0.7, "resistance": 0.006388 },
+        { "state_of_charge": 0.8, "resistance": 0.006567 },
+        { "state_of_charge": 0.9, "resistance": 0.006217 },
+        { "state_of_charge": 1, "resistance": 0.006217 }
+      ]
+    },
+    {
+      "temperature": 55,
+      "lookup": [
+        { "state_of_charge": 0, "resistance": 0.008355 },
+        { "state_of_charge": 0.1, "resistance": 0.008355 },
+        { "state_of_charge": 0.2, "resistance": 0.006752 },
+        { "state_of_charge": 0.3, "resistance": 0.006351 },
+        { "state_of_charge": 0.4, "resistance": 0.006352 },
+        { "state_of_charge": 0.5, "resistance": 0.005987 },
+        { "state_of_charge": 0.6, "resistance": 0.00642 },
+        { "state_of_charge": 0.7, "resistance": 0.006056 },
+        { "state_of_charge": 0.8, "resistance": 0.006221 },
+        { "state_of_charge": 0.9, "resistance": 0.005793 },
+        { "state_of_charge": 1, "resistance": 0.005793 }
+      ]
+    }
+  ],
+  "max_discharge_current": 70,
+  "datasheet_url": "https://nkon.nl"
+}
